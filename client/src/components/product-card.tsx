@@ -1,7 +1,7 @@
 import { Product } from '@/types/product';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Edit, Trash2, ShoppingCart, Pause } from 'lucide-react';
+import { Edit, Trash2, ShoppingCart, Pause, Box } from 'lucide-react';
 
 interface ProductCardProps {
   product: Product;

@@ -34,14 +34,14 @@ export function Sidebar() {
 
           return (
             <Link key={item.path} href={item.path}>
-              <a
-                className={`nav-item flex items-center px-6 py-3 text-slate-300 hover:bg-slate-700 hover:text-white transition-colors ${
+              <div
+                className={`nav-item flex items-center px-6 py-3 text-slate-300 hover:bg-slate-700 hover:text-white transition-colors cursor-pointer ${
                   isActive ? 'active bg-slate-700 text-white' : ''
                 }`}
               >
                 <Icon className="mr-3 w-5 h-5" />
                 {item.label}
-              </a>
+              </div>
             </Link>
           );
         })}
